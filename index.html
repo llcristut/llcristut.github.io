@@ -3,24 +3,24 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>LLC RISTUT · Games</title>
-<meta name="description" content="CobaltSpindle Games">
-<meta name="color-scheme" content="dark">
+<title>LLC RISTUT · Mobile games</title>
+<meta name="description" content="StoneRiver Games">
+<meta name="color-scheme" content="light">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="LLC RISTUT">
-<meta property="og:title" content="LLC RISTUT · Games">
-<meta property="og:description" content="CobaltSpindle Games">
+<meta property="og:title" content="LLC RISTUT · Mobile games">
+<meta property="og:description" content="StoneRiver Games">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="/fonts/archivo.css">
+<link rel="stylesheet" href="/fonts/manrope.css">
 <style>
 :root {
-  --bg: hsl(190 0% 4%);
-  --card: hsl(190 0% 10%);
-  --ink: hsl(190 0% 96%);
-  --muted: hsl(190 0% 62%);
-  --line: hsl(190 0% 16%);
-  --accent: hsl(190 72% 62%);
-  --sans: Archivo, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --paper: #fff;
+  --side: hsl(190 0% 96%);
+  --ink: hsl(190 0% 11%);
+  --muted: hsl(190 0% 37%);
+  --line: hsl(190 0% 89%);
+  --accent: hsl(190 72% 30%);
+  --sans: Manrope, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -30,211 +30,174 @@ img { max-width: 100%; display: block; }
 a { color: inherit; }
 @media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; transition: none !important; } }
 
-body { background: var(--bg); color: var(--ink); font: 400 16px/1.6 var(--sans); }
-.in { max-width: 74rem; margin: 0 auto; padding: 0 clamp(1.1rem, 4vw, 2.4rem); }
-.band > * { min-width: 0; }
-.bar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .6rem 1rem; padding-top: 1.2rem; padding-bottom: 1.2rem; font-size: .82rem; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
-.bar nav { display: flex; gap: 1.4rem; }
-.bar a { text-decoration: none; }
-.bar a:hover { color: var(--accent); }
-.hero { padding-top: clamp(2rem, 7vw, 5rem); padding-bottom: clamp(2.5rem, 7vw, 5rem); border-bottom: 1px solid var(--line); }
-.hero h1 { margin: 0; font: 900 clamp(2.8rem, 11vw, 8.5rem)/.88 var(--sans); letter-spacing: -.045em; text-transform: uppercase; overflow-wrap: anywhere; }
-.hero h1 span { color: var(--accent); }
-.hero p { margin: 1.6rem 0 0; max-width: 34ch; font-size: clamp(1.1rem, 2.4vw, 1.45rem); color: var(--muted); }
-.band { display: grid; gap: 1.4rem; padding-top: clamp(2rem, 5vw, 3.4rem); padding-bottom: clamp(2rem, 5vw, 3.4rem); border-bottom: 1px solid var(--line); }
-.num { font: 900 clamp(3.2rem, 9vw, 6rem)/.8 var(--sans); color: transparent; -webkit-text-stroke: 1.5px var(--accent); letter-spacing: -.04em; }
-.who { display: grid; grid-template-columns: 72px 1fr; gap: 1rem; align-items: center; }
-.who .icon { width: 72px; height: 72px; border-radius: 16px; background: var(--card); }
-.who h2 { margin: 0; font: 800 clamp(1.5rem, 3.6vw, 2.2rem)/1.05 var(--sans); letter-spacing: -.03em; text-transform: uppercase; }
-.band .short { margin: 0; color: var(--muted); max-width: 46ch; }
-.trio { display: grid; grid-template-columns: repeat(3, 1fr); gap: .6rem; }
-.trio img { border-radius: 10px; background: var(--card); border: 1px solid var(--line); }
+body { background: var(--paper); color: var(--ink); font: 400 16px/1.6 var(--sans); }
+.shell { display: grid; min-height: 100vh; }
+aside { background: var(--side); padding: 1.6rem clamp(1.25rem, 4vw, 2rem); display: flex; flex-direction: column; gap: 1.4rem; border-bottom: 1px solid var(--line); }
+aside .brand { font-weight: 800; font-size: 1.5rem; line-height: 1.1; letter-spacing: -.03em; text-decoration: none; }
+aside .tag { margin: 0; color: var(--muted); font-size: .95rem; }
+aside nav { display: flex; gap: 1.2rem; flex-wrap: wrap; }
+aside nav a { text-decoration: none; font-weight: 600; font-size: .95rem; color: var(--muted); }
+aside nav a:hover { color: var(--accent); }
+.reach { display: flex; flex-direction: column; gap: .55rem; font-size: .88rem; }
+.reach a { display: inline-flex; align-items: center; gap: .5rem; text-decoration: none; color: var(--muted); word-break: break-all; }
+.reach a:hover { color: var(--accent); }
+.reach svg { width: 15px; height: 15px; flex: 0 0 15px; }
+main { padding: clamp(1.5rem, 5vw, 3.5rem) clamp(1.25rem, 4vw, 3rem) 3rem; max-width: 62rem; }
+main h2 { margin: 0 0 1.2rem; font-size: 1.7rem; letter-spacing: -.03em; font-weight: 800; }
+.cards { display: grid; gap: 1.4rem; }
+.gcard { border: 1px solid var(--line); border-radius: 22px; padding: 1.4rem; display: grid; gap: 1.2rem; background: var(--paper); }
+.gtop { display: grid; grid-template-columns: 64px 1fr; gap: 1rem; align-items: start; }
+.gtop .icon { width: 64px; height: 64px; border-radius: 15px; background: var(--side); }
+.gtop h3 { margin: 0; font-size: 1.25rem; letter-spacing: -.02em; font-weight: 800; }
+.gtop p { margin: .2rem 0 0; color: var(--muted); font-size: .95rem; }
+.strip { display: flex; gap: .6rem; overflow-x: auto; padding-bottom: .3rem; scrollbar-width: thin; }
+.strip img { height: 15rem; width: auto; aspect-ratio: 9 / 16; background: var(--side); border-radius: 12px; flex: 0 0 auto; border: 1px solid var(--line); }
 .actions { display: flex; gap: .5rem; flex-wrap: wrap; margin: 0; }
-.btn { display: inline-flex; align-items: center; gap: .45rem; padding: .7rem 1.1rem; border-radius: 4px; font-size: .82rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; line-height: 1; text-decoration: none; border: 1px solid transparent; transition: background-color .12s, border-color .12s, color .12s; }
+.btn { display: inline-flex; align-items: center; gap: .45rem; padding: .58rem 1rem; border-radius: 12px; font-size: .88rem; font-weight: 700; line-height: 1; text-decoration: none; border: 1px solid transparent; transition: background-color .12s, border-color .12s, color .12s; }
 .btn svg { width: 14px; height: 14px; }
-.btn-play { background: var(--accent); color: var(--bg); }
-.btn-play:hover { filter: brightness(1.1); }
+.btn-play { background: var(--accent); color: #fff; }
+.btn-play:hover { filter: brightness(1.12); }
 .btn-ghost { border-color: var(--line); }
 .btn-ghost:hover { border-color: var(--accent); color: var(--accent); }
 .btn:focus-visible, a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
-.block { margin: clamp(2.5rem, 6vw, 4rem) 0; background: var(--accent); color: var(--bg); border-radius: 6px; padding: clamp(1.5rem, 5vw, 3rem); display: grid; gap: 2rem; }
-.block h2 { margin: 0 0 .6rem; font: 900 1.6rem/1 var(--sans); text-transform: uppercase; letter-spacing: -.02em; }
-.block p { margin: 0 0 .7rem; max-width: 52ch; }
-.block .reach { display: flex; flex-direction: column; gap: .6rem; }
-.block .reach a { display: inline-flex; align-items: center; gap: .55rem; text-decoration: none; font-weight: 700; word-break: break-all; }
-.block .reach a:hover span { text-decoration: underline; }
-.block .reach svg { width: 17px; height: 17px; flex: 0 0 17px; }
-footer { padding-bottom: 2.4rem; color: var(--muted); font-size: .8rem; letter-spacing: .12em; text-transform: uppercase; }
-.none { color: var(--muted); padding: 2rem 0; }
-@media (min-width: 880px) {
-  .band { grid-template-columns: 9rem 1fr 1.1fr; align-items: start; column-gap: 2.2rem; }
-  .band .txt { display: grid; gap: 1rem; }
-  .block { grid-template-columns: 1.4fr 1fr; }
+.blockq { margin-top: 3rem; display: grid; gap: .7rem; }
+.blockq p { margin: 0; color: var(--muted); max-width: 56ch; }
+footer { margin-top: 3rem; color: var(--muted); font-size: .85rem; }
+.none { color: var(--muted); }
+@media (min-width: 900px) {
+  .shell { grid-template-columns: 18.5rem 1fr; }
+  aside { position: sticky; top: 0; height: 100vh; border-bottom: 0; border-right: 1px solid var(--line); padding-top: 2.4rem; justify-content: flex-start; }
+  aside nav { flex-direction: column; gap: .7rem; }
+  .reach { margin-top: auto; }
 }
 
 </style>
 </head>
 <body>
-<header>
-  <div class="bar in"><span>llcristut.site</span>
-    <nav><a href="#games">Games</a><a href="#about">About</a><a href="#about">Contact</a></nav></div>
-  <div class="hero in">
-    <h1>LLC <span>RISTUT</span></h1>
-    <p>CobaltSpindle Games</p>
-  </div>
-</header>
-<main id="games">
-  <article class="band in">
-    <div class="num" aria-hidden="true">01</div>
-    <div class="txt">
-      <div class="who"><img class="icon" src="/icons/corner-flag-captain.png" alt="" width="72" height="72" loading="lazy"><h2>Corner Flag Captain</h2></div>
-      <p class="short">Match clock, lineups, drill sessions and season stats for football coaches.</p>
-      <p class="actions"><a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.cornerflag.kickoff.log"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72a1 1 0 0 0 1.5.86l11.14-6.86a1 1 0 0 0 0-1.72L9.5 4.28A1 1 0 0 0 8 5.14Z"/></svg>Google Play</a><a class="btn btn-ghost" href="/corner-flag-captain/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.5c0 4.3-2.9 8.3-7 9.5-4.1-1.2-7-5.2-7-9.5V6l7-3Z"/><path d="M9.5 12.2l1.9 1.9 3.5-3.7"/></svg>Privacy policy</a></p>
+<div class="shell">
+  <aside>
+    <a class="brand" href="/">LLC RISTUT</a>
+    <p class="tag">StoneRiver Games</p>
+    <nav><a href="#games">Games</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+    <div class="reach">
+      <a href="mailto:llcristut@proton.me"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="m3 7 8.2 5.6a1.4 1.4 0 0 0 1.6 0L21 7"/></svg><span>llcristut@proton.me</span></a>
     </div>
-    <div class="trio"><img src="/shots/corner-flag-captain_1.png" alt="Corner Flag Captain screenshot 1" loading="lazy" decoding="async"><img src="/shots/corner-flag-captain_2.png" alt="Corner Flag Captain screenshot 2" loading="lazy" decoding="async"><img src="/shots/corner-flag-captain_3.png" alt="Corner Flag Captain screenshot 3" loading="lazy" decoding="async"></div>
-  </article>
-  <article class="band in">
-    <div class="num" aria-hidden="true">02</div>
-    <div class="txt">
-      <div class="who"><img class="icon" src="/icons/court-six-folio.png" alt="" width="72" height="72" loading="lazy"><h2>Court Six Folio</h2></div>
-      <p class="short">Volleyball sideline tool for coaches: scoring, lineups, squad and training.</p>
-      <p class="actions"><a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.courtsix.net.board"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72a1 1 0 0 0 1.5.86l11.14-6.86a1 1 0 0 0 0-1.72L9.5 4.28A1 1 0 0 0 8 5.14Z"/></svg>Google Play</a><a class="btn btn-ghost" href="/court-six-folio/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.5c0 4.3-2.9 8.3-7 9.5-4.1-1.2-7-5.2-7-9.5V6l7-3Z"/><path d="M9.5 12.2l1.9 1.9 3.5-3.7"/></svg>Privacy policy</a></p>
+  </aside>
+  <main>
+    <section id="games">
+      <h2>Games</h2>
+    <div class="cards">
+      <article class="gcard">
+        <div class="gtop"><img class="icon" src="/icons/corner-flag-captain.png" alt="" width="64" height="64" loading="lazy">
+          <div><h3>Corner Flag Captain</h3><p>Match clock, lineups, drill sessions and season stats for football coaches.</p></div></div>
+        <div class="strip"><img src="/shots/corner-flag-captain_1.png" alt="Corner Flag Captain screenshot 1" loading="lazy" decoding="async"><img src="/shots/corner-flag-captain_2.png" alt="Corner Flag Captain screenshot 2" loading="lazy" decoding="async"><img src="/shots/corner-flag-captain_3.png" alt="Corner Flag Captain screenshot 3" loading="lazy" decoding="async"><img src="/shots/corner-flag-captain_4.png" alt="Corner Flag Captain screenshot 4" loading="lazy" decoding="async"></div>
+        <p class="actions"><a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.cornerflag.kickoff.log"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72a1 1 0 0 0 1.5.86l11.14-6.86a1 1 0 0 0 0-1.72L9.5 4.28A1 1 0 0 0 8 5.14Z"/></svg>Google Play</a><a class="btn btn-ghost" href="/corner-flag-captain/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.5c0 4.3-2.9 8.3-7 9.5-4.1-1.2-7-5.2-7-9.5V6l7-3Z"/><path d="M9.5 12.2l1.9 1.9 3.5-3.7"/></svg>Privacy policy</a></p>
+      </article>
+      <article class="gcard">
+        <div class="gtop"><img class="icon" src="/icons/court-six-folio.png" alt="" width="64" height="64" loading="lazy">
+          <div><h3>Court Six Folio</h3><p>Volleyball sideline tool for coaches: scoring, lineups, squad and training.</p></div></div>
+        <div class="strip"><img src="/shots/court-six-folio_1.png" alt="Court Six Folio screenshot 1" loading="lazy" decoding="async"><img src="/shots/court-six-folio_2.png" alt="Court Six Folio screenshot 2" loading="lazy" decoding="async"><img src="/shots/court-six-folio_3.png" alt="Court Six Folio screenshot 3" loading="lazy" decoding="async"><img src="/shots/court-six-folio_4.png" alt="Court Six Folio screenshot 4" loading="lazy" decoding="async"></div>
+        <p class="actions"><a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.courtsix.net.board"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72a1 1 0 0 0 1.5.86l11.14-6.86a1 1 0 0 0 0-1.72L9.5 4.28A1 1 0 0 0 8 5.14Z"/></svg>Google Play</a><a class="btn btn-ghost" href="/court-six-folio/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.5c0 4.3-2.9 8.3-7 9.5-4.1-1.2-7-5.2-7-9.5V6l7-3Z"/><path d="M9.5 12.2l1.9 1.9 3.5-3.7"/></svg>Privacy policy</a></p>
+      </article>
+      <article class="gcard">
+        <div class="gtop"><img class="icon" src="/icons/easy-stretch-routine.png" alt="" width="64" height="64" loading="lazy">
+          <div><h3>Easy Stretch Routine</h3><p>Stretching routines with a countdown for each move, over 14 to 30 days.</p></div></div>
+        <div class="strip"><img src="/shots/easy-stretch-routine_1.png" alt="Easy Stretch Routine screenshot 1" loading="lazy" decoding="async"><img src="/shots/easy-stretch-routine_2.png" alt="Easy Stretch Routine screenshot 2" loading="lazy" decoding="async"><img src="/shots/easy-stretch-routine_3.png" alt="Easy Stretch Routine screenshot 3" loading="lazy" decoding="async"><img src="/shots/easy-stretch-routine_4.png" alt="Easy Stretch Routine screenshot 4" loading="lazy" decoding="async"></div>
+        <p class="actions"><a class="btn btn-play" href="https://play.google.com/store/apps/details?id=me.easystretch.days"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72a1 1 0 0 0 1.5.86l11.14-6.86a1 1 0 0 0 0-1.72L9.5 4.28A1 1 0 0 0 8 5.14Z"/></svg>Google Play</a><a class="btn btn-ghost" href="/easy-stretch-routine/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.5c0 4.3-2.9 8.3-7 9.5-4.1-1.2-7-5.2-7-9.5V6l7-3Z"/><path d="M9.5 12.2l1.9 1.9 3.5-3.7"/></svg>Privacy policy</a></p>
+      </article>
+      <article class="gcard">
+        <div class="gtop"><img class="icon" src="/icons/fastline-locker.png" alt="" width="64" height="64" loading="lazy">
+          <div><h3>Fastline Locker</h3><p>Keep your handball team&#x27;s matches, squad, lineups and training in one place.</p></div></div>
+        <div class="strip"><img src="/shots/fastline-locker_1.png" alt="Fastline Locker screenshot 1" loading="lazy" decoding="async"><img src="/shots/fastline-locker_2.png" alt="Fastline Locker screenshot 2" loading="lazy" decoding="async"><img src="/shots/fastline-locker_3.png" alt="Fastline Locker screenshot 3" loading="lazy" decoding="async"><img src="/shots/fastline-locker_4.png" alt="Fastline Locker screenshot 4" loading="lazy" decoding="async"></div>
+        <p class="actions"><a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.fastlinelocker.lineup.sheet"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72a1 1 0 0 0 1.5.86l11.14-6.86a1 1 0 0 0 0-1.72L9.5 4.28A1 1 0 0 0 8 5.14Z"/></svg>Google Play</a><a class="btn btn-ghost" href="/fastline-locker/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.5c0 4.3-2.9 8.3-7 9.5-4.1-1.2-7-5.2-7-9.5V6l7-3Z"/><path d="M9.5 12.2l1.9 1.9 3.5-3.7"/></svg>Privacy policy</a></p>
+      </article>
+      <article class="gcard">
+        <div class="gtop"><img class="icon" src="/icons/five-aside-maker.png" alt="" width="64" height="64" loading="lazy">
+          <div><h3>Five Aside Maker</h3><p>Plan group stages and finals day for your football tournament at camp.</p></div></div>
+        <div class="strip"><img src="/shots/five-aside-maker_1.png" alt="Five Aside Maker screenshot 1" loading="lazy" decoding="async"><img src="/shots/five-aside-maker_2.png" alt="Five Aside Maker screenshot 2" loading="lazy" decoding="async"><img src="/shots/five-aside-maker_3.png" alt="Five Aside Maker screenshot 3" loading="lazy" decoding="async"><img src="/shots/five-aside-maker_4.png" alt="Five Aside Maker screenshot 4" loading="lazy" decoding="async"></div>
+        <p class="actions"><a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.fiveaside.finals.tracker"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72a1 1 0 0 0 1.5.86l11.14-6.86a1 1 0 0 0 0-1.72L9.5 4.28A1 1 0 0 0 8 5.14Z"/></svg>Google Play</a><a class="btn btn-ghost" href="/five-aside-maker/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.5c0 4.3-2.9 8.3-7 9.5-4.1-1.2-7-5.2-7-9.5V6l7-3Z"/><path d="M9.5 12.2l1.9 1.9 3.5-3.7"/></svg>Privacy policy</a></p>
+      </article>
+      <article class="gcard">
+        <div class="gtop"><img class="icon" src="/icons/fixture-series.png" alt="" width="64" height="64" loading="lazy">
+          <div><h3>Fixture Series</h3><p>Plan basketball leagues, brackets or group cups for your school&#x27;s classes.</p></div></div>
+        <div class="strip"><img src="/shots/fixture-series_1.png" alt="Fixture Series screenshot 1" loading="lazy" decoding="async"><img src="/shots/fixture-series_2.png" alt="Fixture Series screenshot 2" loading="lazy" decoding="async"><img src="/shots/fixture-series_3.png" alt="Fixture Series screenshot 3" loading="lazy" decoding="async"><img src="/shots/fixture-series_4.png" alt="Fixture Series screenshot 4" loading="lazy" decoding="async"></div>
+        <p class="actions"><a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.fixtureseries.rim.scorer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72a1 1 0 0 0 1.5.86l11.14-6.86a1 1 0 0 0 0-1.72L9.5 4.28A1 1 0 0 0 8 5.14Z"/></svg>Google Play</a><a class="btn btn-ghost" href="/fixture-series/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.5c0 4.3-2.9 8.3-7 9.5-4.1-1.2-7-5.2-7-9.5V6l7-3Z"/><path d="M9.5 12.2l1.9 1.9 3.5-3.7"/></svg>Privacy policy</a></p>
+      </article>
+      <article class="gcard">
+        <div class="gtop"><img class="icon" src="/icons/grass-court-hub.png" alt="" width="64" height="64" loading="lazy">
+          <div><h3>Grass Court Hub</h3><p>Draws the fixtures for your amateur tennis league, cup or bracket.</p></div></div>
+        <div class="strip"><img src="/shots/grass-court-hub_1.png" alt="Grass Court Hub screenshot 1" loading="lazy" decoding="async"><img src="/shots/grass-court-hub_2.png" alt="Grass Court Hub screenshot 2" loading="lazy" decoding="async"><img src="/shots/grass-court-hub_3.png" alt="Grass Court Hub screenshot 3" loading="lazy" decoding="async"><img src="/shots/grass-court-hub_4.png" alt="Grass Court Hub screenshot 4" loading="lazy" decoding="async"></div>
+        <p class="actions"><a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.grasscourt.fixture.planner"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72a1 1 0 0 0 1.5.86l11.14-6.86a1 1 0 0 0 0-1.72L9.5 4.28A1 1 0 0 0 8 5.14Z"/></svg>Google Play</a><a class="btn btn-ghost" href="/grass-court-hub/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.5c0 4.3-2.9 8.3-7 9.5-4.1-1.2-7-5.2-7-9.5V6l7-3Z"/><path d="M9.5 12.2l1.9 1.9 3.5-3.7"/></svg>Privacy policy</a></p>
+      </article>
+      <article class="gcard">
+        <div class="gtop"><img class="icon" src="/icons/half-court-studio.png" alt="" width="64" height="64" loading="lazy">
+          <div><h3>Half Court Studio</h3><p>Match clock, score log, lineup board and drill planner for a grassroots team.</p></div></div>
+        <div class="strip"><img src="/shots/half-court-studio_1.png" alt="Half Court Studio screenshot 1" loading="lazy" decoding="async"><img src="/shots/half-court-studio_2.png" alt="Half Court Studio screenshot 2" loading="lazy" decoding="async"><img src="/shots/half-court-studio_3.png" alt="Half Court Studio screenshot 3" loading="lazy" decoding="async"><img src="/shots/half-court-studio_4.png" alt="Half Court Studio screenshot 4" loading="lazy" decoding="async"></div>
+        <p class="actions"><a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.halfcourt.hoop.tracker"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72a1 1 0 0 0 1.5.86l11.14-6.86a1 1 0 0 0 0-1.72L9.5 4.28A1 1 0 0 0 8 5.14Z"/></svg>Google Play</a><a class="btn btn-ghost" href="/half-court-studio/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.5c0 4.3-2.9 8.3-7 9.5-4.1-1.2-7-5.2-7-9.5V6l7-3Z"/><path d="M9.5 12.2l1.9 1.9 3.5-3.7"/></svg>Privacy policy</a></p>
+      </article>
+      <article class="gcard">
+        <div class="gtop"><img class="icon" src="/icons/knockout-maker.png" alt="" width="64" height="64" loading="lazy">
+          <div><h3>Knockout Maker</h3><p>Plan your school&#x27;s volleyball tournament, league or knockout bracket.</p></div></div>
+        <div class="strip"><img src="/shots/knockout-maker_1.png" alt="Knockout Maker screenshot 1" loading="lazy" decoding="async"><img src="/shots/knockout-maker_2.png" alt="Knockout Maker screenshot 2" loading="lazy" decoding="async"><img src="/shots/knockout-maker_3.png" alt="Knockout Maker screenshot 3" loading="lazy" decoding="async"><img src="/shots/knockout-maker_4.png" alt="Knockout Maker screenshot 4" loading="lazy" decoding="async"></div>
+        <p class="actions"><a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.knockoutmaker.court.hub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72a1 1 0 0 0 1.5.86l11.14-6.86a1 1 0 0 0 0-1.72L9.5 4.28A1 1 0 0 0 8 5.14Z"/></svg>Google Play</a><a class="btn btn-ghost" href="/knockout-maker/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.5c0 4.3-2.9 8.3-7 9.5-4.1-1.2-7-5.2-7-9.5V6l7-3Z"/><path d="M9.5 12.2l1.9 1.9 3.5-3.7"/></svg>Privacy policy</a></p>
+      </article>
+      <article class="gcard">
+        <div class="gtop"><img class="icon" src="/icons/oche-scorer.png" alt="" width="64" height="64" loading="lazy">
+          <div><h3>Oche Scorer</h3><p>Organise darts leagues, brackets and group stages, with fixtures drawn for you.</p></div></div>
+        <div class="strip"><img src="/shots/oche-scorer_1.png" alt="Oche Scorer screenshot 1" loading="lazy" decoding="async"><img src="/shots/oche-scorer_2.png" alt="Oche Scorer screenshot 2" loading="lazy" decoding="async"><img src="/shots/oche-scorer_3.png" alt="Oche Scorer screenshot 3" loading="lazy" decoding="async"><img src="/shots/oche-scorer_4.png" alt="Oche Scorer screenshot 4" loading="lazy" decoding="async"></div>
+        <p class="actions"><a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.ochescorer.standings.manager"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72a1 1 0 0 0 1.5.86l11.14-6.86a1 1 0 0 0 0-1.72L9.5 4.28A1 1 0 0 0 8 5.14Z"/></svg>Google Play</a><a class="btn btn-ghost" href="/oche-scorer/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.5c0 4.3-2.9 8.3-7 9.5-4.1-1.2-7-5.2-7-9.5V6l7-3Z"/><path d="M9.5 12.2l1.9 1.9 3.5-3.7"/></svg>Privacy policy</a></p>
+      </article>
+      <article class="gcard">
+        <div class="gtop"><img class="icon" src="/icons/quick-court-tactics.png" alt="" width="64" height="64" loading="lazy">
+          <div><h3>Quick Court Tactics</h3><p>Season results, scorers and lineups for your futsal team, all in one place.</p></div></div>
+        <div class="strip"><img src="/shots/quick-court-tactics_1.png" alt="Quick Court Tactics screenshot 1" loading="lazy" decoding="async"><img src="/shots/quick-court-tactics_2.png" alt="Quick Court Tactics screenshot 2" loading="lazy" decoding="async"><img src="/shots/quick-court-tactics_3.png" alt="Quick Court Tactics screenshot 3" loading="lazy" decoding="async"><img src="/shots/quick-court-tactics_4.png" alt="Quick Court Tactics screenshot 4" loading="lazy" decoding="async"></div>
+        <p class="actions"><a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.quickcourt.match.ledger"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72a1 1 0 0 0 1.5.86l11.14-6.86a1 1 0 0 0 0-1.72L9.5 4.28A1 1 0 0 0 8 5.14Z"/></svg>Google Play</a><a class="btn btn-ghost" href="/quick-court-tactics/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.5c0 4.3-2.9 8.3-7 9.5-4.1-1.2-7-5.2-7-9.5V6l7-3Z"/><path d="M9.5 12.2l1.9 1.9 3.5-3.7"/></svg>Privacy policy</a></p>
+      </article>
+      <article class="gcard">
+        <div class="gtop"><img class="icon" src="/icons/rally-builder.png" alt="" width="64" height="64" loading="lazy">
+          <div><h3>Rally Builder</h3><p>Draw table tennis leagues, brackets and group stages; enter each game score.</p></div></div>
+        <div class="strip"><img src="/shots/rally-builder_1.png" alt="Rally Builder screenshot 1" loading="lazy" decoding="async"><img src="/shots/rally-builder_2.png" alt="Rally Builder screenshot 2" loading="lazy" decoding="async"><img src="/shots/rally-builder_3.png" alt="Rally Builder screenshot 3" loading="lazy" decoding="async"><img src="/shots/rally-builder_4.png" alt="Rally Builder screenshot 4" loading="lazy" decoding="async"></div>
+        <p class="actions"><a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.rallybuilder.group.sheet"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72a1 1 0 0 0 1.5.86l11.14-6.86a1 1 0 0 0 0-1.72L9.5 4.28A1 1 0 0 0 8 5.14Z"/></svg>Google Play</a><a class="btn btn-ghost" href="/rally-builder/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.5c0 4.3-2.9 8.3-7 9.5-4.1-1.2-7-5.2-7-9.5V6l7-3Z"/><path d="M9.5 12.2l1.9 1.9 3.5-3.7"/></svg>Privacy policy</a></p>
+      </article>
+      <article class="gcard">
+        <div class="gtop"><img class="icon" src="/icons/revision-countdown.png" alt="" width="64" height="64" loading="lazy">
+          <div><h3>Revision Countdown</h3><p>Plan your exams and topics, track days left, and time your focus sessions.</p></div></div>
+        <div class="strip"><img src="/shots/revision-countdown_1.png" alt="Revision Countdown screenshot 1" loading="lazy" decoding="async"><img src="/shots/revision-countdown_2.png" alt="Revision Countdown screenshot 2" loading="lazy" decoding="async"><img src="/shots/revision-countdown_3.png" alt="Revision Countdown screenshot 3" loading="lazy" decoding="async"><img src="/shots/revision-countdown_4.png" alt="Revision Countdown screenshot 4" loading="lazy" decoding="async"></div>
+        <p class="actions"><a class="btn btn-play" href="https://play.google.com/store/apps/details?id=net.revisioncountdownnotes"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72a1 1 0 0 0 1.5.86l11.14-6.86a1 1 0 0 0 0-1.72L9.5 4.28A1 1 0 0 0 8 5.14Z"/></svg>Google Play</a><a class="btn btn-ghost" href="/revision-countdown/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.5c0 4.3-2.9 8.3-7 9.5-4.1-1.2-7-5.2-7-9.5V6l7-3Z"/><path d="M9.5 12.2l1.9 1.9 3.5-3.7"/></svg>Privacy policy</a></p>
+      </article>
+      <article class="gcard">
+        <div class="gtop"><img class="icon" src="/icons/ruck-playbook.png" alt="" width="64" height="64" loading="lazy">
+          <div><h3>Ruck Playbook</h3><p>Tracks tries and penalties, lineups and training plans for one rugby team.</p></div></div>
+        <div class="strip"><img src="/shots/ruck-playbook_1.png" alt="Ruck Playbook screenshot 1" loading="lazy" decoding="async"><img src="/shots/ruck-playbook_2.png" alt="Ruck Playbook screenshot 2" loading="lazy" decoding="async"><img src="/shots/ruck-playbook_3.png" alt="Ruck Playbook screenshot 3" loading="lazy" decoding="async"><img src="/shots/ruck-playbook_4.png" alt="Ruck Playbook screenshot 4" loading="lazy" decoding="async"></div>
+        <p class="actions"><a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.ruckplaybook.lineup.hub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72a1 1 0 0 0 1.5.86l11.14-6.86a1 1 0 0 0 0-1.72L9.5 4.28A1 1 0 0 0 8 5.14Z"/></svg>Google Play</a><a class="btn btn-ghost" href="/ruck-playbook/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.5c0 4.3-2.9 8.3-7 9.5-4.1-1.2-7-5.2-7-9.5V6l7-3Z"/><path d="M9.5 12.2l1.9 1.9 3.5-3.7"/></svg>Privacy policy</a></p>
+      </article>
+      <article class="gcard">
+        <div class="gtop"><img class="icon" src="/icons/slapshot-roster.png" alt="" width="64" height="64" loading="lazy">
+          <div><h3>Slapshot Roster</h3><p>Plan practices and track goals, roster and lineups for your hockey team.</p></div></div>
+        <div class="strip"><img src="/shots/slapshot-roster_1.png" alt="Slapshot Roster screenshot 1" loading="lazy" decoding="async"><img src="/shots/slapshot-roster_2.png" alt="Slapshot Roster screenshot 2" loading="lazy" decoding="async"><img src="/shots/slapshot-roster_3.png" alt="Slapshot Roster screenshot 3" loading="lazy" decoding="async"><img src="/shots/slapshot-roster_4.png" alt="Slapshot Roster screenshot 4" loading="lazy" decoding="async"></div>
+        <p class="actions"><a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.slapshotroster.drill.ledger"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72a1 1 0 0 0 1.5.86l11.14-6.86a1 1 0 0 0 0-1.72L9.5 4.28A1 1 0 0 0 8 5.14Z"/></svg>Google Play</a><a class="btn btn-ghost" href="/slapshot-roster/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.5c0 4.3-2.9 8.3-7 9.5-4.1-1.2-7-5.2-7-9.5V6l7-3Z"/><path d="M9.5 12.2l1.9 1.9 3.5-3.7"/></svg>Privacy policy</a></p>
+      </article>
+      <article class="gcard">
+        <div class="gtop"><img class="icon" src="/icons/vibora-draw.png" alt="" width="64" height="64" loading="lazy">
+          <div><h3>Vibora Draw</h3><p>Set up padel tournaments, draw the fixtures and enter every score.</p></div></div>
+        <div class="strip"><img src="/shots/vibora-draw_1.png" alt="Vibora Draw screenshot 1" loading="lazy" decoding="async"><img src="/shots/vibora-draw_2.png" alt="Vibora Draw screenshot 2" loading="lazy" decoding="async"><img src="/shots/vibora-draw_3.png" alt="Vibora Draw screenshot 3" loading="lazy" decoding="async"><img src="/shots/vibora-draw_4.png" alt="Vibora Draw screenshot 4" loading="lazy" decoding="async"></div>
+        <p class="actions"><a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.viboradraw.group.planner"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72a1 1 0 0 0 1.5.86l11.14-6.86a1 1 0 0 0 0-1.72L9.5 4.28A1 1 0 0 0 8 5.14Z"/></svg>Google Play</a><a class="btn btn-ghost" href="/vibora-draw/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.5c0 4.3-2.9 8.3-7 9.5-4.1-1.2-7-5.2-7-9.5V6l7-3Z"/><path d="M9.5 12.2l1.9 1.9 3.5-3.7"/></svg>Privacy policy</a></p>
+      </article>
     </div>
-    <div class="trio"><img src="/shots/court-six-folio_1.png" alt="Court Six Folio screenshot 1" loading="lazy" decoding="async"><img src="/shots/court-six-folio_2.png" alt="Court Six Folio screenshot 2" loading="lazy" decoding="async"><img src="/shots/court-six-folio_3.png" alt="Court Six Folio screenshot 3" loading="lazy" decoding="async"></div>
-  </article>
-  <article class="band in">
-    <div class="num" aria-hidden="true">03</div>
-    <div class="txt">
-      <div class="who"><img class="icon" src="/icons/easy-stretch-routine.png" alt="" width="72" height="72" loading="lazy"><h2>Easy Stretch Routine</h2></div>
-      <p class="short">Stretching routines with a countdown for each move, over 14 to 30 days.</p>
-      <p class="actions"><a class="btn btn-play" href="https://play.google.com/store/apps/details?id=me.easystretch.days"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72a1 1 0 0 0 1.5.86l11.14-6.86a1 1 0 0 0 0-1.72L9.5 4.28A1 1 0 0 0 8 5.14Z"/></svg>Google Play</a><a class="btn btn-ghost" href="/easy-stretch-routine/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.5c0 4.3-2.9 8.3-7 9.5-4.1-1.2-7-5.2-7-9.5V6l7-3Z"/><path d="M9.5 12.2l1.9 1.9 3.5-3.7"/></svg>Privacy policy</a></p>
-    </div>
-    <div class="trio"><img src="/shots/easy-stretch-routine_1.png" alt="Easy Stretch Routine screenshot 1" loading="lazy" decoding="async"><img src="/shots/easy-stretch-routine_2.png" alt="Easy Stretch Routine screenshot 2" loading="lazy" decoding="async"><img src="/shots/easy-stretch-routine_3.png" alt="Easy Stretch Routine screenshot 3" loading="lazy" decoding="async"></div>
-  </article>
-  <article class="band in">
-    <div class="num" aria-hidden="true">04</div>
-    <div class="txt">
-      <div class="who"><img class="icon" src="/icons/fastline-locker.png" alt="" width="72" height="72" loading="lazy"><h2>Fastline Locker</h2></div>
-      <p class="short">Keep your handball team&#x27;s matches, squad, lineups and training in one place.</p>
-      <p class="actions"><a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.fastlinelocker.lineup.sheet"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72a1 1 0 0 0 1.5.86l11.14-6.86a1 1 0 0 0 0-1.72L9.5 4.28A1 1 0 0 0 8 5.14Z"/></svg>Google Play</a><a class="btn btn-ghost" href="/fastline-locker/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.5c0 4.3-2.9 8.3-7 9.5-4.1-1.2-7-5.2-7-9.5V6l7-3Z"/><path d="M9.5 12.2l1.9 1.9 3.5-3.7"/></svg>Privacy policy</a></p>
-    </div>
-    <div class="trio"><img src="/shots/fastline-locker_1.png" alt="Fastline Locker screenshot 1" loading="lazy" decoding="async"><img src="/shots/fastline-locker_2.png" alt="Fastline Locker screenshot 2" loading="lazy" decoding="async"><img src="/shots/fastline-locker_3.png" alt="Fastline Locker screenshot 3" loading="lazy" decoding="async"></div>
-  </article>
-  <article class="band in">
-    <div class="num" aria-hidden="true">05</div>
-    <div class="txt">
-      <div class="who"><img class="icon" src="/icons/five-aside-maker.png" alt="" width="72" height="72" loading="lazy"><h2>Five Aside Maker</h2></div>
-      <p class="short">Plan group stages and finals day for your football tournament at camp.</p>
-      <p class="actions"><a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.fiveaside.finals.tracker"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72a1 1 0 0 0 1.5.86l11.14-6.86a1 1 0 0 0 0-1.72L9.5 4.28A1 1 0 0 0 8 5.14Z"/></svg>Google Play</a><a class="btn btn-ghost" href="/five-aside-maker/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.5c0 4.3-2.9 8.3-7 9.5-4.1-1.2-7-5.2-7-9.5V6l7-3Z"/><path d="M9.5 12.2l1.9 1.9 3.5-3.7"/></svg>Privacy policy</a></p>
-    </div>
-    <div class="trio"><img src="/shots/five-aside-maker_1.png" alt="Five Aside Maker screenshot 1" loading="lazy" decoding="async"><img src="/shots/five-aside-maker_2.png" alt="Five Aside Maker screenshot 2" loading="lazy" decoding="async"><img src="/shots/five-aside-maker_3.png" alt="Five Aside Maker screenshot 3" loading="lazy" decoding="async"></div>
-  </article>
-  <article class="band in">
-    <div class="num" aria-hidden="true">06</div>
-    <div class="txt">
-      <div class="who"><img class="icon" src="/icons/fixture-series.png" alt="" width="72" height="72" loading="lazy"><h2>Fixture Series</h2></div>
-      <p class="short">Plan basketball leagues, brackets or group cups for your school&#x27;s classes.</p>
-      <p class="actions"><a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.fixtureseries.rim.scorer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72a1 1 0 0 0 1.5.86l11.14-6.86a1 1 0 0 0 0-1.72L9.5 4.28A1 1 0 0 0 8 5.14Z"/></svg>Google Play</a><a class="btn btn-ghost" href="/fixture-series/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.5c0 4.3-2.9 8.3-7 9.5-4.1-1.2-7-5.2-7-9.5V6l7-3Z"/><path d="M9.5 12.2l1.9 1.9 3.5-3.7"/></svg>Privacy policy</a></p>
-    </div>
-    <div class="trio"><img src="/shots/fixture-series_1.png" alt="Fixture Series screenshot 1" loading="lazy" decoding="async"><img src="/shots/fixture-series_2.png" alt="Fixture Series screenshot 2" loading="lazy" decoding="async"><img src="/shots/fixture-series_3.png" alt="Fixture Series screenshot 3" loading="lazy" decoding="async"></div>
-  </article>
-  <article class="band in">
-    <div class="num" aria-hidden="true">07</div>
-    <div class="txt">
-      <div class="who"><img class="icon" src="/icons/grass-court-hub.png" alt="" width="72" height="72" loading="lazy"><h2>Grass Court Hub</h2></div>
-      <p class="short">Draws the fixtures for your amateur tennis league, cup or bracket.</p>
-      <p class="actions"><a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.grasscourt.fixture.planner"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72a1 1 0 0 0 1.5.86l11.14-6.86a1 1 0 0 0 0-1.72L9.5 4.28A1 1 0 0 0 8 5.14Z"/></svg>Google Play</a><a class="btn btn-ghost" href="/grass-court-hub/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.5c0 4.3-2.9 8.3-7 9.5-4.1-1.2-7-5.2-7-9.5V6l7-3Z"/><path d="M9.5 12.2l1.9 1.9 3.5-3.7"/></svg>Privacy policy</a></p>
-    </div>
-    <div class="trio"><img src="/shots/grass-court-hub_1.png" alt="Grass Court Hub screenshot 1" loading="lazy" decoding="async"><img src="/shots/grass-court-hub_2.png" alt="Grass Court Hub screenshot 2" loading="lazy" decoding="async"><img src="/shots/grass-court-hub_3.png" alt="Grass Court Hub screenshot 3" loading="lazy" decoding="async"></div>
-  </article>
-  <article class="band in">
-    <div class="num" aria-hidden="true">08</div>
-    <div class="txt">
-      <div class="who"><img class="icon" src="/icons/half-court-studio.png" alt="" width="72" height="72" loading="lazy"><h2>Half Court Studio</h2></div>
-      <p class="short">Match clock, score log, lineup board and drill planner for a grassroots team.</p>
-      <p class="actions"><a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.halfcourt.hoop.tracker"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72a1 1 0 0 0 1.5.86l11.14-6.86a1 1 0 0 0 0-1.72L9.5 4.28A1 1 0 0 0 8 5.14Z"/></svg>Google Play</a><a class="btn btn-ghost" href="/half-court-studio/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.5c0 4.3-2.9 8.3-7 9.5-4.1-1.2-7-5.2-7-9.5V6l7-3Z"/><path d="M9.5 12.2l1.9 1.9 3.5-3.7"/></svg>Privacy policy</a></p>
-    </div>
-    <div class="trio"><img src="/shots/half-court-studio_1.png" alt="Half Court Studio screenshot 1" loading="lazy" decoding="async"><img src="/shots/half-court-studio_2.png" alt="Half Court Studio screenshot 2" loading="lazy" decoding="async"><img src="/shots/half-court-studio_3.png" alt="Half Court Studio screenshot 3" loading="lazy" decoding="async"></div>
-  </article>
-  <article class="band in">
-    <div class="num" aria-hidden="true">09</div>
-    <div class="txt">
-      <div class="who"><img class="icon" src="/icons/knockout-maker.png" alt="" width="72" height="72" loading="lazy"><h2>Knockout Maker</h2></div>
-      <p class="short">Plan your school&#x27;s volleyball tournament, league or knockout bracket.</p>
-      <p class="actions"><a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.knockoutmaker.court.hub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72a1 1 0 0 0 1.5.86l11.14-6.86a1 1 0 0 0 0-1.72L9.5 4.28A1 1 0 0 0 8 5.14Z"/></svg>Google Play</a><a class="btn btn-ghost" href="/knockout-maker/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.5c0 4.3-2.9 8.3-7 9.5-4.1-1.2-7-5.2-7-9.5V6l7-3Z"/><path d="M9.5 12.2l1.9 1.9 3.5-3.7"/></svg>Privacy policy</a></p>
-    </div>
-    <div class="trio"><img src="/shots/knockout-maker_1.png" alt="Knockout Maker screenshot 1" loading="lazy" decoding="async"><img src="/shots/knockout-maker_2.png" alt="Knockout Maker screenshot 2" loading="lazy" decoding="async"><img src="/shots/knockout-maker_3.png" alt="Knockout Maker screenshot 3" loading="lazy" decoding="async"></div>
-  </article>
-  <article class="band in">
-    <div class="num" aria-hidden="true">10</div>
-    <div class="txt">
-      <div class="who"><img class="icon" src="/icons/oche-scorer.png" alt="" width="72" height="72" loading="lazy"><h2>Oche Scorer</h2></div>
-      <p class="short">Organise darts leagues, brackets and group stages, with fixtures drawn for you.</p>
-      <p class="actions"><a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.ochescorer.standings.manager"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72a1 1 0 0 0 1.5.86l11.14-6.86a1 1 0 0 0 0-1.72L9.5 4.28A1 1 0 0 0 8 5.14Z"/></svg>Google Play</a><a class="btn btn-ghost" href="/oche-scorer/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.5c0 4.3-2.9 8.3-7 9.5-4.1-1.2-7-5.2-7-9.5V6l7-3Z"/><path d="M9.5 12.2l1.9 1.9 3.5-3.7"/></svg>Privacy policy</a></p>
-    </div>
-    <div class="trio"><img src="/shots/oche-scorer_1.png" alt="Oche Scorer screenshot 1" loading="lazy" decoding="async"><img src="/shots/oche-scorer_2.png" alt="Oche Scorer screenshot 2" loading="lazy" decoding="async"><img src="/shots/oche-scorer_3.png" alt="Oche Scorer screenshot 3" loading="lazy" decoding="async"></div>
-  </article>
-  <article class="band in">
-    <div class="num" aria-hidden="true">11</div>
-    <div class="txt">
-      <div class="who"><img class="icon" src="/icons/quick-court-tactics.png" alt="" width="72" height="72" loading="lazy"><h2>Quick Court Tactics</h2></div>
-      <p class="short">Season results, scorers and lineups for your futsal team, all in one place.</p>
-      <p class="actions"><a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.quickcourt.match.ledger"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72a1 1 0 0 0 1.5.86l11.14-6.86a1 1 0 0 0 0-1.72L9.5 4.28A1 1 0 0 0 8 5.14Z"/></svg>Google Play</a><a class="btn btn-ghost" href="/quick-court-tactics/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.5c0 4.3-2.9 8.3-7 9.5-4.1-1.2-7-5.2-7-9.5V6l7-3Z"/><path d="M9.5 12.2l1.9 1.9 3.5-3.7"/></svg>Privacy policy</a></p>
-    </div>
-    <div class="trio"><img src="/shots/quick-court-tactics_1.png" alt="Quick Court Tactics screenshot 1" loading="lazy" decoding="async"><img src="/shots/quick-court-tactics_2.png" alt="Quick Court Tactics screenshot 2" loading="lazy" decoding="async"><img src="/shots/quick-court-tactics_3.png" alt="Quick Court Tactics screenshot 3" loading="lazy" decoding="async"></div>
-  </article>
-  <article class="band in">
-    <div class="num" aria-hidden="true">12</div>
-    <div class="txt">
-      <div class="who"><img class="icon" src="/icons/rally-builder.png" alt="" width="72" height="72" loading="lazy"><h2>Rally Builder</h2></div>
-      <p class="short">Draw table tennis leagues, brackets and group stages; enter each game score.</p>
-      <p class="actions"><a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.rallybuilder.group.sheet"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72a1 1 0 0 0 1.5.86l11.14-6.86a1 1 0 0 0 0-1.72L9.5 4.28A1 1 0 0 0 8 5.14Z"/></svg>Google Play</a><a class="btn btn-ghost" href="/rally-builder/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.5c0 4.3-2.9 8.3-7 9.5-4.1-1.2-7-5.2-7-9.5V6l7-3Z"/><path d="M9.5 12.2l1.9 1.9 3.5-3.7"/></svg>Privacy policy</a></p>
-    </div>
-    <div class="trio"><img src="/shots/rally-builder_1.png" alt="Rally Builder screenshot 1" loading="lazy" decoding="async"><img src="/shots/rally-builder_2.png" alt="Rally Builder screenshot 2" loading="lazy" decoding="async"><img src="/shots/rally-builder_3.png" alt="Rally Builder screenshot 3" loading="lazy" decoding="async"></div>
-  </article>
-  <article class="band in">
-    <div class="num" aria-hidden="true">13</div>
-    <div class="txt">
-      <div class="who"><img class="icon" src="/icons/revision-countdown.png" alt="" width="72" height="72" loading="lazy"><h2>Revision Countdown</h2></div>
-      <p class="short">Plan your exams and topics, track days left, and time your focus sessions.</p>
-      <p class="actions"><a class="btn btn-play" href="https://play.google.com/store/apps/details?id=net.revisioncountdownnotes"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72a1 1 0 0 0 1.5.86l11.14-6.86a1 1 0 0 0 0-1.72L9.5 4.28A1 1 0 0 0 8 5.14Z"/></svg>Google Play</a><a class="btn btn-ghost" href="/revision-countdown/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.5c0 4.3-2.9 8.3-7 9.5-4.1-1.2-7-5.2-7-9.5V6l7-3Z"/><path d="M9.5 12.2l1.9 1.9 3.5-3.7"/></svg>Privacy policy</a></p>
-    </div>
-    <div class="trio"><img src="/shots/revision-countdown_1.png" alt="Revision Countdown screenshot 1" loading="lazy" decoding="async"><img src="/shots/revision-countdown_2.png" alt="Revision Countdown screenshot 2" loading="lazy" decoding="async"><img src="/shots/revision-countdown_3.png" alt="Revision Countdown screenshot 3" loading="lazy" decoding="async"></div>
-  </article>
-  <article class="band in">
-    <div class="num" aria-hidden="true">14</div>
-    <div class="txt">
-      <div class="who"><img class="icon" src="/icons/ruck-playbook.png" alt="" width="72" height="72" loading="lazy"><h2>Ruck Playbook</h2></div>
-      <p class="short">Tracks tries and penalties, lineups and training plans for one rugby team.</p>
-      <p class="actions"><a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.ruckplaybook.lineup.hub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72a1 1 0 0 0 1.5.86l11.14-6.86a1 1 0 0 0 0-1.72L9.5 4.28A1 1 0 0 0 8 5.14Z"/></svg>Google Play</a><a class="btn btn-ghost" href="/ruck-playbook/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.5c0 4.3-2.9 8.3-7 9.5-4.1-1.2-7-5.2-7-9.5V6l7-3Z"/><path d="M9.5 12.2l1.9 1.9 3.5-3.7"/></svg>Privacy policy</a></p>
-    </div>
-    <div class="trio"><img src="/shots/ruck-playbook_1.png" alt="Ruck Playbook screenshot 1" loading="lazy" decoding="async"><img src="/shots/ruck-playbook_2.png" alt="Ruck Playbook screenshot 2" loading="lazy" decoding="async"><img src="/shots/ruck-playbook_3.png" alt="Ruck Playbook screenshot 3" loading="lazy" decoding="async"></div>
-  </article>
-  <article class="band in">
-    <div class="num" aria-hidden="true">15</div>
-    <div class="txt">
-      <div class="who"><img class="icon" src="/icons/slapshot-roster.png" alt="" width="72" height="72" loading="lazy"><h2>Slapshot Roster</h2></div>
-      <p class="short">Plan practices and track goals, roster and lineups for your hockey team.</p>
-      <p class="actions"><a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.slapshotroster.drill.ledger"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72a1 1 0 0 0 1.5.86l11.14-6.86a1 1 0 0 0 0-1.72L9.5 4.28A1 1 0 0 0 8 5.14Z"/></svg>Google Play</a><a class="btn btn-ghost" href="/slapshot-roster/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.5c0 4.3-2.9 8.3-7 9.5-4.1-1.2-7-5.2-7-9.5V6l7-3Z"/><path d="M9.5 12.2l1.9 1.9 3.5-3.7"/></svg>Privacy policy</a></p>
-    </div>
-    <div class="trio"><img src="/shots/slapshot-roster_1.png" alt="Slapshot Roster screenshot 1" loading="lazy" decoding="async"><img src="/shots/slapshot-roster_2.png" alt="Slapshot Roster screenshot 2" loading="lazy" decoding="async"><img src="/shots/slapshot-roster_3.png" alt="Slapshot Roster screenshot 3" loading="lazy" decoding="async"></div>
-  </article>
-  <article class="band in">
-    <div class="num" aria-hidden="true">16</div>
-    <div class="txt">
-      <div class="who"><img class="icon" src="/icons/vibora-draw.png" alt="" width="72" height="72" loading="lazy"><h2>Vibora Draw</h2></div>
-      <p class="short">Set up padel tournaments, draw the fixtures and enter every score.</p>
-      <p class="actions"><a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.viboradraw.group.planner"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72a1 1 0 0 0 1.5.86l11.14-6.86a1 1 0 0 0 0-1.72L9.5 4.28A1 1 0 0 0 8 5.14Z"/></svg>Google Play</a><a class="btn btn-ghost" href="/vibora-draw/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.5c0 4.3-2.9 8.3-7 9.5-4.1-1.2-7-5.2-7-9.5V6l7-3Z"/><path d="M9.5 12.2l1.9 1.9 3.5-3.7"/></svg>Privacy policy</a></p>
-    </div>
-    <div class="trio"><img src="/shots/vibora-draw_1.png" alt="Vibora Draw screenshot 1" loading="lazy" decoding="async"><img src="/shots/vibora-draw_2.png" alt="Vibora Draw screenshot 2" loading="lazy" decoding="async"><img src="/shots/vibora-draw_3.png" alt="Vibora Draw screenshot 3" loading="lazy" decoding="async"></div>
-  </article>
-  <section id="about" class="in"><div class="block">
-    <div><h2>About</h2><p>We design casual games featuring obstacle courses. Players can learn the mechanics through small, manageable tasks.</p><p>The catalogue grows one title at a time. New releases appear on this page as soon as they are live.</p></div>
-    <div><h2>Contact</h2><div class="reach">
-        <a href="mailto:ceo@llcristut.online"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="m3 7 8.2 5.6a1.4 1.4 0 0 0 1.6 0L21 7"/></svg><span>ceo@llcristut.online</span></a>
-      </div></div>
-  </div></section>
-</main>
-<footer class="in">&copy; 2026 LLC RISTUT</footer>
+    </section>
+    <section id="about" class="blockq">
+      <h2 style="margin:0">About</h2>
+      <p>We build interactive worlds where players gather resources, develop strategies, and overcome obstacles. Our games combine exploration with thoughtful progression and accessible controls.</p>
+      <p>We would rather ship a few games we are happy with than many we are not. Write to us any time.</p>
+    </section>
+    <section id="contact" class="blockq">
+      <h2 style="margin:0">Contact</h2>
+      <div class="reach" style="font-size:1rem">
+        <a href="mailto:llcristut@proton.me"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="m3 7 8.2 5.6a1.4 1.4 0 0 0 1.6 0L21 7"/></svg><span>llcristut@proton.me</span></a>
+      </div>
+    </section>
+    <footer>&copy; 2026 LLC RISTUT &middot; llcristut.online</footer>
+  </main>
+</div>
 </body>
 </html>
